@@ -1,91 +1,305 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://unpkg.com/feather-icons"></script>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Mengenal Kabupaten Cianjur — tanah Sugih Mukti, budaya Ngaos Mamaos Maenpo, warisan Lampu Gentur, Gunung Padang, dan kuliner legendaris khas Cianjur.">
+    <title>Cianjur Jago — Budaya, Warisan &amp; Kuliner Khas Kabupaten Cianjur</title>
+    <link rel="icon" type="image/png" href="logo/logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cabin&display=swap" rel="stylesheet">
-    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <section>
-        <div class="navbar">
-            <h1>Cianjur Jago</h1>
-            <div class="navbar-nav" id="myNav">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#makanan-khas">Makanan Khas</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="dark-mode" onclick="dark()">
-                <i id="sun" data-feather="sun"></i>
-                <i id="moon" data-feather="moon"></i>
-            </div>
-            <div class="icon-menu">
-                <a href="javascript:void(0);" onclick="myFunction()"><i data-feather="menu"></i></a>
+    <header class="site-header" id="siteHeader">
+        <div class="container navbar">
+            <a href="#home" class="brand" aria-label="Cianjur Jago - Beranda">
+                <img src="logo/logo.png" alt="Lambang Kabupaten Cianjur" class="brand-emblem" width="32" height="32">
+                <span class="brand-text">
+                    <span class="brand-name">Cianjur Jago</span>
+                    <span class="brand-motto">Sugih Mukti</span>
+                </span>
+            </a>
+
+            <nav class="navbar-nav" id="myNav" aria-label="Navigasi utama">
+                <a href="#home" class="nav-link">Beranda</a>
+                <a href="#about" class="nav-link">Tentang</a>
+                <a href="#warisan" class="nav-link">Warisan</a>
+                <a href="#makanan-khas" class="nav-link">Kuliner Khas</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="icon-btn dark-mode" id="themeToggle" onclick="dark()" aria-label="Ubah mode gelap atau terang">
+                    <i id="sun" data-feather="sun"></i>
+                    <i id="moon" data-feather="moon"></i>
+                </button>
+                <button type="button" class="icon-btn icon-menu" id="menuToggle" onclick="myFunction()" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="myNav">
+                    <i id="menuIcon" data-feather="menu"></i>
+                </button>
             </div>
         </div>
-    </section>
+    </header>
 
-    <section id="home">
-        <div class="profile">
-            <h1>Kabupaten Cianjur</h1>
-            <img src="logo/logo.png" alt="">
-        </div>
-    </section>
-
-    <section>
-        <div class="about">
-            <div>
-                <h1 id="about">About</h1>
+    <main>
+        <!-- Hero: Full-bleed Cianjur Pandanwangi & Gunung Gede Panorama -->
+        <section id="home" class="hero">
+            <div class="hero-media" aria-hidden="true">
+                <img src="assets/hero-cianjur.jpg" alt="" class="hero-bg">
+                <div class="hero-scrim"></div>
             </div>
-            <div>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore qui, magnam, neque voluptas
-                    aliquid,
-                    quo aut ducimus deleniti quae sit debitis. Eum, cumque non nihil harum nostrum veritatis laudantium
-                    enim
-                    doloribus maiores sapiente tempora quasi illo ex possimus assumenda laborum facere. Cum ullam
-                    exercitationem harum nulla pariatur ut adipisci omnis eos hic quae eligendi at vero soluta, dolorem
-                    veritatis molestiae? Repellat, amet. Assumenda suscipit numquam corporis delectus alias minima
-                    provident
-                </p>
-                <div class="about-img">
-                    <img src="/logo/alun-alun-cianjur.png" alt="">
+
+            <div class="container hero-inner">
+                <div class="hero-content reveal">
+                    <p class="hero-location">
+                        <svg class="rice-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 21V4" />
+                            <path d="M12 16c-2.5 0-4.5-1.5-5-4 2.5 0 4.5 1.5 5 4Z" />
+                            <path d="M12 12c2.5 0 4.5-1.5 5-4-2.5 0-4.5 1.5-5 4Z" />
+                            <path d="M12 8c-2 0-3.8-1.2-4.2-3.2 2 0 3.8 1.2 4.2 3.2Z" />
+                        </svg>
+                        <span>Kabupaten Cianjur, Jawa Barat</span>
+                    </p>
+                    <h1 class="hero-title">Tatar Cianjur,<br>Tanah Sugih Mukti</h1>
+                    <p class="hero-lead">
+                        Lumbung beras Pandanwangi di kaki Gunung Gede Pangrango — tempat tradisi Ngaos, Mamaos, Maenpo, dan racikan kuliner Sunda hidup berdampingan.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#makanan-khas" class="btn-primary">
+                            <span>Jelajahi Kuliner Khas</span>
+                            <i data-feather="arrow-right"></i>
+                        </a>
+                        <a href="#about" class="btn-ghost">Kenali Cianjur</a>
+                    </div>
+                </div>
+
+                <dl class="hero-facts reveal">
+                    <div class="hero-fact">
+                        <dt>Hari Jadi</dt>
+                        <dd>12 Juli 1677</dd>
+                    </div>
+                    <div class="hero-fact">
+                        <dt>Tiga Pilar Budaya</dt>
+                        <dd>Ngaos · Mamaos · Maenpo</dd>
+                    </div>
+                    <div class="hero-fact">
+                        <dt>Kuliner Pilihan</dt>
+                        <dd>8 Sajian Legendaris</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Tentang Cianjur -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-copy reveal">
+                        <span class="section-tag">Tentang Kabupaten Cianjur</span>
+                        <h2 class="section-title">Kota Santri di Pelukan Pegunungan Priangan</h2>
+                        <p class="body-lg">
+                            Berdiri sejak 12 Juli 1677 di bawah kepemimpinan Raden Aria Wiratanudatar I, Kabupaten Cianjur tumbuh sebagai salah satu pusat kebudayaan Sunda paling berpengaruh di Jawa Barat. Semboyan <strong>Sugih Mukti</strong> yang tertera pada lambang daerah mencerminkan cita-cita hidup makmur lahir batin dan bermartabat.
+                        </p>
+                        <p class="body-md">
+                            Tanahnya yang subur di lereng Gunung Gede Pangrango melahirkan beras Pandanwangi beraroma khas, sementara kehidupan masyarakatnya ditopang tiga pilar filosofi lokal yang tetap terjaga hingga kini.
+                        </p>
+
+                        <div class="pillars" aria-label="Tiga pilar budaya Cianjur">
+                            <article class="pillar-item">
+                                <span class="pillar-num">01</span>
+                                <h3>Ngaos</h3>
+                                <p>Tradisi mengaji dan kehidupan religius yang mengakar di pesantren serta Masjid Agung.</p>
+                            </article>
+                            <article class="pillar-item">
+                                <span class="pillar-num">02</span>
+                                <h3>Mamaos</h3>
+                                <p>Seni tembang Sunda Cianjuran yang lahir di pendopo, berpadu petikan kecapi dan suling.</p>
+                            </article>
+                            <article class="pillar-item">
+                                <span class="pillar-num">03</span>
+                                <h3>Maenpo</h3>
+                                <p>Pencak silat khas Cianjur yang memadukan kehalusan rasa, keseimbangan, dan ketangkasan.</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <figure class="about-figure reveal">
+                        <div class="about-photo-frame">
+                            <img src="logo/alun-alun-cianjur.png" alt="Pemandangan Masjid Agung dan Alun-Alun Kabupaten Cianjur">
+                        </div>
+                        <figcaption class="about-caption">
+                            <img src="logo/logo.png" alt="Lambang Sugih Mukti Kabupaten Cianjur" class="caption-crest" width="44" height="44">
+                            <div>
+                                <strong>Masjid Agung &amp; Alun-Alun Cianjur</strong>
+                                <span>Jantung sejarah, ruang publik warga, dan penanda titik tengah Tatar Cianjur.</span>
+                            </div>
+                        </figcaption>
+                    </figure>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="makanan-khas">
-        <div class="product">
-            <div>
-                <h1 class="title">Makanan Khas</h1>
+        <!-- Ornamental Pandanwangi Rice Stalk Divider -->
+        <div class="cianjur-divider" aria-hidden="true">
+            <span class="divider-line"></span>
+            <svg class="divider-motif" viewBox="0 0 64 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 12h16" />
+                <path d="M42 12h16" />
+                <path d="M32 20V4" />
+                <path d="M32 16c-3 0-5.2-1.8-5.8-4.5 3 0 5.2 1.8 5.8 4.5Z" />
+                <path d="M32 12.5c3 0 5.2-1.8 5.8-4.5-3 0-5.2 1.8-5.8 4.5Z" />
+                <path d="M32 8.5c-2.2 0-4-1.3-4.5-3.5 2.2 0 4 1.3 4.5 3.5Z" />
+            </svg>
+            <span class="divider-line"></span>
+        </div>
+
+        <!-- Warisan & Pesona Khas Cianjur -->
+        <section id="warisan" class="section heritage-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-tag">Pesona &amp; Warisan Lokal</span>
+                        <h2 class="section-title">Ikon Budaya Khas Cianjur</h2>
+                    </div>
+                    <p class="section-summary">
+                        Dari tempaan kuningan pengrajin Gentur hingga susunan batu megalitikum di lereng Campaka, setiap sudut Cianjur menyimpan jejak karya dan sejarah.
+                    </p>
+                </div>
+
+                <div class="heritage-grid">
+                    <article class="heritage-card heritage-card--featured reveal">
+                        <div class="heritage-media">
+                            <img src="assets/lampu-gentur.jpg" alt="Tugu Lampu Gentur yang menjadi ikon kota di Kabupaten Cianjur">
+                        </div>
+                        <div class="heritage-body">
+                            <span class="heritage-place">Ikon Kota &amp; Kriya Warungkondang</span>
+                            <h3>Tugu &amp; Lampu Gentur</h3>
+                            <p>
+                                Berawal dari kerajinan lentera kuningan tempa dan kaca patri buatan tangan warga Desa Jambudipa, Warungkondang sejak dekade 1970-an, Lampu Gentur kini berdiri megah pula sebagai tugu penyambut di jantung kota Cianjur.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="heritage-card reveal">
+                        <div class="heritage-media">
+                            <img src="assets/kecapi-suling.jpg" alt="Alat musik tradisional Kecapi dan Suling Sunda Cianjuran">
+                        </div>
+                        <div class="heritage-body">
+                            <span class="heritage-place">Tradisi Mamaos Cianjuran</span>
+                            <h3>Kecapi Suling</h3>
+                            <p>
+                                Dentingan halus kecapi indung, rincik, dan tiupan suling bambu menjadi jiwa Tembang Sunda Cianjuran yang penuh keteduhan.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="heritage-card reveal">
+                        <div class="heritage-media">
+                            <img src="assets/gunung-padang.jpg" alt="Punden berundak batu andesit Situs Megalitikum Gunung Padang di Cianjur">
+                        </div>
+                        <div class="heritage-body">
+                            <span class="heritage-place">Desa Karyamukti, Campaka</span>
+                            <h3>Situs Gunung Padang</h3>
+                            <p>
+                                Kompleks punden berundak dari batu andesit kolom purba di puncak perbukitan berkabut, salah satu situs megalitikum terbesar di Asia Tenggara.
+                            </p>
+                        </div>
+                    </article>
+                </div>
             </div>
-            <div id="products">
-                <!-- Di sini pakai DOM di index.js -->
+        </section>
+
+        <!-- Makanan Khas Cianjur -->
+        <section id="makanan-khas" class="section culinary-section">
+            <div class="container">
+                <div class="section-header culinary-header reveal">
+                    <div>
+                        <span class="section-tag">Kuliner Legendaris</span>
+                        <h2 class="section-title">Rasa Asli dari Dapur Cianjur</h2>
+                    </div>
+
+                    <div class="filter-bar" role="tablist" aria-label="Filter kategori kuliner khas Cianjur">
+                        <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="semua">Semua</button>
+                        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="berat">Makanan Berat</button>
+                        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="oleholeh">Oleh-oleh &amp; Camilan</button>
+                        <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="minuman">Minuman</button>
+                    </div>
+                </div>
+
+                <div id="products" class="culinary-grid" aria-live="polite">
+                    <!-- Dirender dinamis oleh index.js -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Detail Kuliner Modal -->
+    <div class="modal-backdrop" id="culinaryModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-panel">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Tutup jendela detail">
+                <i data-feather="x"></i>
+            </button>
+            <div class="modal-media">
+                <img id="modalImage" src="logo/Geco.jpg" alt="Geco Cianjur">
+            </div>
+            <div class="modal-content">
+                <span class="modal-category" id="modalCategory"></span>
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <p class="modal-desc" id="modalDesc"></p>
+                <dl class="modal-meta">
+                    <div>
+                        <dt>Ciri khas rasa</dt>
+                        <dd id="modalTaste"></dd>
+                    </div>
+                    <div>
+                        <dt>Cocok dinikmati saat</dt>
+                        <dd id="modalMoment"></dd>
+                    </div>
+                </dl>
             </div>
         </div>
-    </section>
+    </div>
 
-    <section>
-        <div class="popup">
-            <a href="https://wa.me/qr/S3CRVW4LSPCIH1" class="img"><img src="/logo/whatsapp--v1.png" alt=""></a>
-            <div class="popup-massage">
-                <a class="req" href="https://wa.me/qr/S3CRVW4LSPCIH1">Butuh Bantuan?</a>
+    <!-- Floating WhatsApp Helper -->
+    <div class="popup">
+        <a href="https://wa.me/qr/S3CRVW4LSPCIH1" class="wa-fab" target="_blank" rel="noopener noreferrer" aria-label="Hubungi via WhatsApp - Butuh Bantuan?">
+            <img src="logo/whatsapp--v1.png" alt="" width="24" height="24">
+            <span class="wa-label">Butuh Bantuan?</span>
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img src="logo/logo.png" alt="Lambang Kabupaten Cianjur" width="40" height="40">
+                <div>
+                    <strong>Cianjur Jago</strong>
+                    <p>Catatan singkat budaya, warisan, dan kuliner khas Kabupaten Cianjur.</p>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#warisan">Warisan</a>
+                <a href="#makanan-khas">Kuliner Khas</a>
+            </div>
+
+            <div class="footer-social" aria-label="Tautan media sosial">
+                <a href="#" aria-label="GitHub"><i data-feather="github"></i></a>
+                <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
             </div>
         </div>
-    </section>
-
-    <footer id="contact">
-        <a href="#"><i data-feather="github"></i></a>
-        <a href="#"><i data-feather="facebook"></i></a>
-        <a href="#"><i data-feather="instagram"></i></a>
-        <p>Created by Ramli Fariji. &copy;2026</p>
+        <div class="container footer-bottom">
+            <p>Created by Ramli Fariji. &copy; 2026</p>
+            <p class="footer-motto">Ngaos · Mamaos · Maenpo — Sugih Mukti</p>
+        </div>
     </footer>
 
     <script>
